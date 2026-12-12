@@ -2,7 +2,7 @@
 
 **Mission:** Combine line following **and** obstacle dodging. Your robot needs to decide which job to do at each moment.
 
-> 📥 **Open this lesson in MakeCode:** on the [MakeCode home screen](https://makecode.microbit.org/), click **Import → Import URL** and paste:
+> 📥 **Open this lesson in MakeCode:** on the [MakeCode home screen](https://makecode.microbit.org/), click **Import → Import URL…** (*not* New Project) and paste:
 >
 > ```
 > https://github.com/sharkforge/cutebot-buddies/lessons/09-smart-robot

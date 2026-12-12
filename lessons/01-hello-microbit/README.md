@@ -2,7 +2,7 @@
 
 **Mission:** Meet the robot's *brain* before we give it wheels.
 
-> 📥 **Open this lesson in MakeCode:** on the [MakeCode home screen](https://makecode.microbit.org/), click **Import → Import URL** and paste:
+> 📥 **Open this lesson in MakeCode:** on the [MakeCode home screen](https://makecode.microbit.org/), click **Import → Import URL…** (*not* New Project) and paste:
 >
 > ```
 > https://github.com/sharkforge/cutebot-buddies/lessons/01-hello-microbit

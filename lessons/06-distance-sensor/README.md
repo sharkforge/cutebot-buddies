@@ -2,7 +2,7 @@
 
 **Mission:** Use the ultrasonic sensor so your robot **stops before it hits a wall**.
 
-> 📥 **Open this lesson in MakeCode:** on the [MakeCode home screen](https://makecode.microbit.org/), click **Import → Import URL** and paste:
+> 📥 **Open this lesson in MakeCode:** on the [MakeCode home screen](https://makecode.microbit.org/), click **Import → Import URL…** (*not* New Project) and paste:
 >
 > ```
 > https://github.com/sharkforge/cutebot-buddies/lessons/06-distance-sensor
