@@ -25,4 +25,43 @@
 - ⭐⭐ Zig-zag down the hallway: forward, left, forward, right… using a loop.
 - ⭐⭐⭐ A 5-pointed star! (Turns of 144°)
 
+## 🧩 The finished blocks
+
+This is the same program as the JavaScript in [`main.ts`](main.ts), written out block by block.
+
+> **How to read this:** Each block that sits **un-indented** is its own block on the workspace.
+> Blocks that are **indented** go *inside* the block above them.
+> `[ ]` is a dropdown, number, or text you set. `( )` is a round or pointy block you drop into a slot.
+> For colors, pick the closest swatch in the color picker.
+
+```text
+on start
+    set [turnTime] to [0.45]
+    set [sideTime] to [1]
+    show icon [😀 happy]
+
+on button [A] pressed
+    repeat [4] times
+        Go [Forward] at speed [50] % for ( sideTime ) seconds
+        Go [Right] at speed [50] % for ( turnTime ) seconds
+    show icon [◻️ square]
+
+on button [B] pressed
+    repeat [3] times
+        Go [Forward] at speed [50] % for ( sideTime ) seconds
+        Go [Right] at speed [50] % for ( ( turnTime ) × [1.33] ) seconds
+    show icon [🔺 triangle]
+```
+
+**Where to find these blocks**
+
+| Block | Category |
+|---|---|
+| `set … to`, the `turnTime` and `sideTime` bubbles | 🔴 Variables (click **Make a Variable…** first) |
+| `repeat … times` | 🟢 Loops |
+| `( ) × ( )` | 🟪 Math |
+| `Go … at speed … for … seconds` | 🟢 CuteBot |
+| `on button pressed` | 🟣 Input |
+| `show icon` | 🔵 Basic |
+
 **Compare with:** [`main.ts`](main.ts)

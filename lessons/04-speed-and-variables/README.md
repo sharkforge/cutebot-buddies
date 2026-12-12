@@ -32,4 +32,55 @@ Use `Set left wheel speed` + `pause (ms) 1000` + `Stop car immediately`. Fill in
 - ⭐⭐ Figure 8!
 - ⭐⭐⭐ "Smooth start": use a loop to speed up from 0 to 60, 10 at a time.
 
+## 🧩 The finished blocks
+
+This is the same program as the JavaScript in [`main.ts`](main.ts), written out block by block.
+
+> **How to read this:** Each block that sits **un-indented** is its own block on the workspace.
+> Blocks that are **indented** go *inside* the block above them.
+> `[ ]` is a dropdown, number, or text you set. `( )` is a round or pointy block you drop into a slot.
+> For colors, pick the closest swatch in the color picker.
+
+```text
+on start
+    set [speed] to [30]
+    show number ( speed )
+
+on button [A] pressed
+    change [speed] by [10]
+    if < ( speed ) > [100] > then
+        set [speed] to [100]
+    show number ( speed )
+
+on button [B] pressed
+    change [speed] by [-10]
+    if < ( speed ) < [0] > then
+        set [speed] to [0]
+    show number ( speed )
+
+on button [A+B] pressed
+    Set left wheel speed ( speed ) % right wheel speed ( speed ) %
+    pause (ms) [1000]
+    Stop car immediately
+
+on [shake]
+    Set left wheel speed [50] % right wheel speed [20] %
+    pause (ms) [1500]
+    Set left wheel speed [20] % right wheel speed [50] %
+    pause (ms) [1500]
+    Set left wheel speed [50] % right wheel speed [-50] %
+    pause (ms) [1000]
+    Stop car immediately
+```
+
+**Where to find these blocks**
+
+| Block | Category |
+|---|---|
+| `set … to`, `change … by`, the `speed` bubble | 🔴 Variables |
+| `if … then`, `<`, `>` comparisons | 🔷 Logic |
+| `Set left wheel speed … right wheel speed`, `Stop car immediately` | 🟢 CuteBot |
+| `on button pressed`, `on shake` | 🟣 Input |
+| `show number`, `pause (ms)` | 🔵 Basic |
+
 **Compare with:** [`main.ts`](main.ts)

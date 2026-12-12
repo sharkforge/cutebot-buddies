@@ -25,4 +25,42 @@
 - ⭐⭐ Button A+B plays a song (**Music** category).
 - ⭐⭐⭐ Make a "reaction game": show a ❤️ after a random wait, then see who presses first!
 
+## 🧩 The finished blocks
+
+This is the same program as the JavaScript in [`main.ts`](main.ts), written out block by block.
+
+> **How to read this:** Each block that sits **un-indented** is its own block on the workspace.
+> Blocks that are **indented** go *inside* the block above them.
+> `[ ]` is a dropdown, number, or text you set. `( )` is a round or pointy block you drop into a slot.
+> For colors, pick the closest swatch in the color picker.
+
+```text
+on start
+    show icon [😀 happy]
+
+on button [A] pressed
+    show icon [❤️ heart]
+
+on button [B] pressed
+    show string ["CUTEBOT"]
+
+on button [A+B] pressed
+    play tone [Middle C] for [1/2 beat]
+    play tone [Middle E] for [1/2 beat]
+    play tone [Middle G] for [1/2 beat]
+    play tone [High C] for [1 beat]
+
+on [shake]
+    show number ( pick random [1] to [6] )
+```
+
+**Where to find these blocks**
+
+| Block | Category |
+|---|---|
+| `on start`, `show icon`, `show string`, `show number` | 🔵 Basic |
+| `on button pressed`, `on shake` | 🟣 Input |
+| `play tone` | 🟠 Music |
+| `pick random` | 🟪 Math |
+
 **Compare with:** [`main.ts`](main.ts)

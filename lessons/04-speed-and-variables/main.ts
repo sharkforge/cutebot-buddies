@@ -5,7 +5,7 @@
 let speed = 30
 
 input.onButtonPressed(Button.A, function () {
-    speed = speed + 10
+    speed += 10
     if (speed > 100) {
         speed = 100
     }
@@ -13,7 +13,7 @@ input.onButtonPressed(Button.A, function () {
 })
 
 input.onButtonPressed(Button.B, function () {
-    speed = speed - 10
+    speed += -10
     if (speed < 0) {
         speed = 0
     }

@@ -19,6 +19,8 @@
 5. Add **`Set LED headlights ALL color 🟩`** before driving forward, and 🟥 before going backward.
 6. Make **button B** do **`Stop car immediately`**. That's your emergency stop.
 
+> 💡 To light just one side, pick `Left_RGB` or `Right_RGB` in the headlight dropdown.
+
 ## Think about it
 - What happens if you **swap** the forward and backward blocks?
 - What happens at speed 100? At speed 10? (Very slow speeds might not move at all. Why?)
@@ -27,5 +29,45 @@
 - ⭐ Drive out 1 second and come back to the exact same spot.
 - ⭐⭐ Make the robot "dance": forward, spin, back, spin, with lights changing each move.
 - ⭐⭐⭐ Drive around a chair and come back. Plan it on paper first!
+
+## 🧩 The finished blocks
+
+This is the same program as the JavaScript in [`main.ts`](main.ts), written out block by block.
+
+> **How to read this:** Each block that sits **un-indented** is its own block on the workspace.
+> Blocks that are **indented** go *inside* the block above them.
+> `[ ]` is a dropdown, number, or text you set. `( )` is a round or pointy block you drop into a slot.
+> For colors, pick the closest swatch in the color picker.
+
+```text
+on start
+    show icon [😀 happy]
+
+on button [A] pressed
+    Set LED headlights [ALL] color [🟩 green]
+    Go [Forward] at speed [50] % for [1] seconds
+    Set LED headlights [ALL] color [🟥 red]
+    Go [Backward] at speed [50] % for [1] seconds
+    Turn off all LED headlights
+    Set LED headlights [Left_RGB] color [🟨 yellow]
+    Go [Left] at speed [50] % for [0.5] seconds
+    Turn off all LED headlights
+    Set LED headlights [Right_RGB] color [🟨 yellow]
+    Go [Right] at speed [50] % for [0.5] seconds
+    Turn off all LED headlights
+    show icon [✔️ yes]
+
+on button [B] pressed
+    Stop car immediately
+    Turn off all LED headlights
+```
+
+**Where to find these blocks**
+
+| Block | Category |
+|---|---|
+| `Go … at speed … for … seconds`, `Set LED headlights`, `Turn off all LED headlights`, `Stop car immediately` | 🟢 CuteBot |
+| `on button pressed` | 🟣 Input |
+| `on start`, `show icon` | 🔵 Basic |
 
 **Compare with:** [`main.ts`](main.ts)

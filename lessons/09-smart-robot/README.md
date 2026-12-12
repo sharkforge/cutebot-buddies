@@ -46,4 +46,106 @@ so you can **see** what the robot is thinking: 🟢 follow, 🔴 dodge, 🔵 sea
 - ⭐⭐ Add a **FINISHED** mode: stop and do a victory dance at the end of the course.
 - ⭐⭐⭐ Make the robot dodge **left** or **right**, depending on which side has more room.
 
+## 🧩 The finished blocks
+
+This is the same program as the JavaScript in [`main.ts`](main.ts), written out block by block.
+
+> **How to read this:** Each block that sits **un-indented** is its own block on the workspace.
+> Blocks that are **indented** go *inside* the block above them.
+> `[ ]` is a dropdown, number, or text you set. `( )` is a round or pointy block you drop into a slot.
+> For colors, pick the closest swatch in the color picker.
+
+```text
+on start
+    set [STOPPED] to [0]
+    set [FOLLOW] to [1]
+    set [DODGE] to [2]
+    set [SEARCH] to [3]
+    set [mode] to [0]
+    set [distance] to [0]
+    set [lastTurn] to [0]
+    set [fast] to [40]
+    set [slow] to [5]
+    set [tooClose] to [12]
+    set [turnTime] to [0.45]
+    call setMode ( STOPPED )
+
+function setMode ( newMode )
+    set [mode] to ( newMode )
+    show number ( mode )
+    if < ( mode ) = ( STOPPED ) > then
+        Stop car immediately
+        Turn off all LED headlights
+    else if < ( mode ) = ( FOLLOW ) > then
+        Set LED headlights [ALL] color [🟩 green]
+    else if < ( mode ) = ( DODGE ) > then
+        Set LED headlights [ALL] color [🟥 red]
+    else if < ( mode ) = ( SEARCH ) > then
+        Set LED headlights [ALL] color [🟦 blue]
+
+function followLine
+    if < Tracking state is [● ●] > then
+        Set left wheel speed ( fast ) % right wheel speed ( fast ) %
+    else if < Tracking state is [● ◌] > then
+        Set left wheel speed ( slow ) % right wheel speed ( fast ) %
+        set [lastTurn] to [0]
+    else if < Tracking state is [◌ ●] > then
+        Set left wheel speed ( fast ) % right wheel speed ( slow ) %
+        set [lastTurn] to [1]
+    else
+        if < ( lastTurn ) = [0] > then
+            Set left wheel speed [-20] % right wheel speed [30] %
+        else
+            Set left wheel speed [30] % right wheel speed [-20] %
+
+function dodgeObstacle
+    Stop car immediately
+    play tone [Middle A] for [1/8 beat]
+    Go [Right] at speed [50] % for ( turnTime ) seconds
+    Go [Forward] at speed [40] % for [0.8] seconds
+    Go [Left] at speed [50] % for ( turnTime ) seconds
+    Go [Forward] at speed [40] % for [1.2] seconds
+    Go [Left] at speed [50] % for ( turnTime ) seconds
+    call setMode ( SEARCH )
+
+function searchForLine
+    if < Tracking state is [◌ ◌] > then
+        Set left wheel speed [25] % right wheel speed [25] %
+    else
+        Go [Right] at speed [40] % for ( ( turnTime ) × [0.8] ) seconds
+        set [lastTurn] to [1]
+        call setMode ( FOLLOW )
+
+on button [A] pressed
+    call setMode ( FOLLOW )
+
+on button [B] pressed
+    call setMode ( STOPPED )
+
+forever
+    if < ( mode ) = ( FOLLOW ) > then
+        set [distance] to ( HC-SR04 Sonar unit [cm] )
+        if < < ( distance ) > [0] > and < ( distance ) < ( tooClose ) > > then
+            call setMode ( DODGE )
+        else
+            call followLine
+    else if < ( mode ) = ( DODGE ) > then
+        call dodgeObstacle
+    else if < ( mode ) = ( SEARCH ) > then
+        call searchForLine
+```
+
+**Where to find these blocks**
+
+| Block | Category |
+|---|---|
+| `function`, `call`, the `newMode` bubble | 🔵 Advanced → Functions. For `setMode`, click **Add a parameter → Number** and name it `newMode`. |
+| `set … to`, all the variable bubbles | 🔴 Variables |
+| `if … else if … else`, `and`, `=`, `<`, `>` | 🔷 Logic |
+| `( ) × ( )` | 🟪 Math |
+| `play tone` | 🟠 Music |
+| Car, headlight, tracking, and sonar blocks | 🟢 CuteBot |
+| `forever`, `show number` | 🔵 Basic |
+| `on button pressed` | 🟣 Input |
+
 **Compare with:** [`main.ts`](main.ts)
