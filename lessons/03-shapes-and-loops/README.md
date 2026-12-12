@@ -2,7 +2,7 @@
 
 **Mission:** Drive a perfect square without copying the same blocks 4 times.
 
-> 📥 **Open this lesson in MakeCode:** on the [MakeCode home screen](https://makecode.microbit.org/), click **Import → Import URL** and paste:
+> 📥 **Open this lesson in MakeCode:** on the [MakeCode home screen](https://makecode.microbit.org/), click **Import → Import URL…** (*not* New Project) and paste:
 >
 > ```
 > https://github.com/sharkforge/cutebot-buddies/lessons/03-shapes-and-loops

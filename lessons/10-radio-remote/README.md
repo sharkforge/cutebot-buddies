@@ -4,7 +4,7 @@
 It's great for fun, and for rescuing your robot during practice!
 
 > 📥 **Open these in MakeCode:** this lesson has **two** projects, one for each micro:bit.
-> On the [MakeCode home screen](https://makecode.microbit.org/), click **Import → Import URL** and paste one of these:
+> On the [MakeCode home screen](https://makecode.microbit.org/), click **Import → Import URL…** (*not* New Project) and paste one of these:
 >
 > | Project | URL |
 > |---|---|

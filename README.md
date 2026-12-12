@@ -52,10 +52,15 @@ MakeCode can't move between folders inside one project, so **every lesson is its
 with its own `pxt.json`. To open one:
 
 1. Go to the [MakeCode home screen](https://makecode.microbit.org/).
-2. Click **Import → Import URL**.
-3. Paste the lesson's URL from the table below and click **Go ahead!**
-4. The project opens in **JavaScript** view. Click **Blocks** at the top to switch to blocks.
+2. Click the **Import** button. It's on the right side of the **My Projects** heading.
+3. Choose **Import URL…**.
+4. Paste the lesson's URL from the table below and click **Go ahead!**
+5. The project opens in **JavaScript** view. Click **Blocks** at the top to switch to blocks.
    The Cutebot extension is already included.
+
+> ⚠️ **Don't paste the URL into the "New Project" box!** That makes an empty project
+> with the URL as its name. If the import worked, your project is named after the lesson,
+> like **`cutebot-05-functions`**, and you can see the lesson code in it.
 
 | Lesson | Import URL |
 |---|---|
