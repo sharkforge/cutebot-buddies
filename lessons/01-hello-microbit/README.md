@@ -2,6 +2,14 @@
 
 **Mission:** Meet the robot's *brain* before we give it wheels.
 
+> 📥 **Open this lesson in MakeCode:** on the [MakeCode home screen](https://makecode.microbit.org/), click **Import → Import URL** and paste:
+>
+> ```
+> https://github.com/sharkforge/cutebot-buddies/lessons/01-hello-microbit
+> ```
+>
+> It opens in **JavaScript** view. Click **Blocks** at the top to see the blocks. Try building it yourself first, and open the demo to compare or get unstuck!
+
 ## You'll learn
 - How to use the MakeCode editor and simulator
 - The difference between **`on start`** (runs once) and **`forever`** (runs again and again)

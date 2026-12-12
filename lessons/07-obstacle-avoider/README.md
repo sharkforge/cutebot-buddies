@@ -2,6 +2,14 @@
 
 **Mission:** Build an **autonomous** robot that drives around a room without crashing, all by itself!
 
+> 📥 **Open this lesson in MakeCode:** on the [MakeCode home screen](https://makecode.microbit.org/), click **Import → Import URL** and paste:
+>
+> ```
+> https://github.com/sharkforge/cutebot-buddies/lessons/07-obstacle-avoider
+> ```
+>
+> It opens in **JavaScript** view. Click **Blocks** at the top to see the blocks. Try building it yourself first, and open the demo to compare or get unstuck!
+
 ## You'll learn
 - **Algorithms**: a step-by-step plan to solve a problem
 - **forever + if**: checking the sensor again and again, super fast

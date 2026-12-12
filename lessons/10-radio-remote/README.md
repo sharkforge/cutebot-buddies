@@ -3,6 +3,14 @@
 **Mission:** Drive your Cutebot with a **second micro:bit** as a remote control.
 It's great for fun, and for rescuing your robot during practice!
 
+> 📥 **Open these in MakeCode:** this lesson has **two** projects, one for each micro:bit.
+> On the [MakeCode home screen](https://makecode.microbit.org/), click **Import → Import URL** and paste one of these:
+>
+> | Project | URL |
+> |---|---|
+> | 🎮 Controller (in your hand) | `https://github.com/sharkforge/cutebot-buddies/lessons/10-radio-remote/controller` |
+> | 🚗 Robot (in the Cutebot) | `https://github.com/sharkforge/cutebot-buddies/lessons/10-radio-remote/robot` |
+
 ## You'll learn
 - **Radio**: micro:bits can send messages to each other without wires
 - **Sender** (controller) vs **receiver** (robot)
@@ -38,7 +46,7 @@ If two teams use the same number, you'll drive each other's robots. 😅
 
 ## 🧩 The finished blocks
 
-These are the same programs as the JavaScript in [`controller.ts`](controller.ts) and [`robot.ts`](robot.ts), written out block by block. **Build each one in its own project.**
+These are the same programs as the JavaScript in [`controller/main.ts`](controller/main.ts) and [`robot/main.ts`](robot/main.ts), written out block by block. **Build each one in its own project.**
 
 > **How to read this:** Each block that sits **un-indented** is its own block on the workspace.
 > Blocks that are **indented** go *inside* the block above them.
@@ -120,4 +128,4 @@ forever
 | Car and headlight blocks | 🟢 CuteBot |
 | `forever`, `pause (ms)`, `show string` | 🔵 Basic |
 
-**Compare with:** [`controller.ts`](controller.ts) and [`robot.ts`](robot.ts)
+**Compare with:** [`controller/main.ts`](controller/main.ts) and [`robot/main.ts`](robot/main.ts)

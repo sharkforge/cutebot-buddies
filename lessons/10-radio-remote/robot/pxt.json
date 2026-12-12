@@ -1,0 +1,18 @@
+{
+    "name": "cutebot-10-remote-robot",
+    "version": "1.0.0",
+    "description": "Lesson 10 (bonus): Radio remote, the ROBOT micro:bit",
+    "dependencies": {
+        "core": "*",
+        "radio": "*",
+        "cutebot": "github:elecfreaks/pxt-cutebot#v6.2.6"
+    },
+    "files": [
+        "main.ts",
+        "README.md"
+    ],
+    "preferredEditor": "tsprj",
+    "supportedTargets": [
+        "microbit"
+    ]
+}

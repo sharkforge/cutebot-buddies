@@ -2,6 +2,14 @@
 
 **Mission:** Combine line following **and** obstacle dodging. Your robot needs to decide which job to do at each moment.
 
+> 📥 **Open this lesson in MakeCode:** on the [MakeCode home screen](https://makecode.microbit.org/), click **Import → Import URL** and paste:
+>
+> ```
+> https://github.com/sharkforge/cutebot-buddies/lessons/09-smart-robot
+> ```
+>
+> It opens in **JavaScript** view. Click **Blocks** at the top to see the blocks. Try building it yourself first, and open the demo to compare or get unstuck!
+
 ## The big idea: modes (a "state machine")
 Your robot is always in exactly **one mode**. Certain events make it **switch** to another mode.
 A traffic light works the same way: it's always green, yellow, *or* red, never two at once.

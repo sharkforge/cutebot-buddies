@@ -2,6 +2,14 @@
 
 **Mission:** Use the ultrasonic sensor so your robot **stops before it hits a wall**.
 
+> 📥 **Open this lesson in MakeCode:** on the [MakeCode home screen](https://makecode.microbit.org/), click **Import → Import URL** and paste:
+>
+> ```
+> https://github.com/sharkforge/cutebot-buddies/lessons/06-distance-sensor
+> ```
+>
+> It opens in **JavaScript** view. Click **Blocks** at the top to see the blocks. Try building it yourself first, and open the demo to compare or get unstuck!
+
 The two silver "eyes" on the front work like a bat. One eye sends out a sound
 too high for us to hear, and the other listens for the echo. The longer the echo
 takes, the farther away the object is.

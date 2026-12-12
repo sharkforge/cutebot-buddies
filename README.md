@@ -34,11 +34,10 @@ You'll build programs with **code blocks**. Every lesson also includes the
 3. Search for **`cutebot`** and click the **Cutebot** extension by ElecFreaks.
    A green **CuteBot** category shows up in your blocks list. 🎉
 4. Open a lesson folder (for example [`lessons/02-first-drive`](lessons/02-first-drive)).
-5. **Option A (build it yourself, recommended):** Follow the pictures and steps
-   in the lesson's `README.md` and drag the blocks in yourself.
-   **Option B (load the demo):** Click **JavaScript** at the top of the editor,
-   delete what's there, paste in the lesson's `main.ts`, then click **Blocks**.
-   Your code turns into blocks!
+5. **Option A (build it yourself, recommended):** Follow the steps and the
+   **🧩 The finished blocks** list in the lesson's `README.md`, and drag the blocks in yourself.
+   **Option B (load the demo):** Import the lesson as its own project (see
+   [Opening a lesson in MakeCode](#-opening-a-lesson-in-makecode) below).
 6. Plug in the micro:bit, click **Download**, and follow the steps to
    **pair** it (WebUSB). After pairing, Download sends the code straight to the robot.
 7. Slide the Cutebot's power switch **ON** and watch it go!
@@ -47,12 +46,35 @@ You'll build programs with **code blocks**. Every lesson also includes the
 > left) before downloading. The simulator can't move a real car, but it can
 > catch lots of mistakes.
 
-### Importing this whole repo into MakeCode
+### 📥 Opening a lesson in MakeCode
 
-The root of this repo is a working MakeCode project ([`pxt.json`](pxt.json) +
-[`main.ts`](main.ts)), and it already includes the Cutebot extension.
-In MakeCode, click **Import → Import URL** and paste this repository's GitHub URL.
-The starter program will open, ready to download.
+MakeCode can't move between folders inside one project, so **every lesson is its own MakeCode project**
+with its own `pxt.json`. To open one:
+
+1. Go to the [MakeCode home screen](https://makecode.microbit.org/).
+2. Click **Import → Import URL**.
+3. Paste the lesson's URL from the table below and click **Go ahead!**
+4. The project opens in **JavaScript** view. Click **Blocks** at the top to switch to blocks.
+   The Cutebot extension is already included.
+
+| Lesson | Import URL |
+|---|---|
+| Starter (robot check) | `https://github.com/sharkforge/cutebot-buddies` |
+| 1. Hello, micro:bit! | `https://github.com/sharkforge/cutebot-buddies/lessons/01-hello-microbit` |
+| 2. First Drive | `https://github.com/sharkforge/cutebot-buddies/lessons/02-first-drive` |
+| 3. Shapes and Loops | `https://github.com/sharkforge/cutebot-buddies/lessons/03-shapes-and-loops` |
+| 4. Speed and Variables | `https://github.com/sharkforge/cutebot-buddies/lessons/04-speed-and-variables` |
+| 5. Functions | `https://github.com/sharkforge/cutebot-buddies/lessons/05-functions` |
+| 6. Robot Eyes | `https://github.com/sharkforge/cutebot-buddies/lessons/06-distance-sensor` |
+| 7. Obstacle Avoider | `https://github.com/sharkforge/cutebot-buddies/lessons/07-obstacle-avoider` |
+| 8. Line Follower | `https://github.com/sharkforge/cutebot-buddies/lessons/08-line-follower` |
+| 9. Smart Robot | `https://github.com/sharkforge/cutebot-buddies/lessons/09-smart-robot` |
+| 10. Radio Remote: 🎮 controller | `https://github.com/sharkforge/cutebot-buddies/lessons/10-radio-remote/controller` |
+| 10. Radio Remote: 🚗 robot | `https://github.com/sharkforge/cutebot-buddies/lessons/10-radio-remote/robot` |
+| 🏁 Obstacle Course Runner | `https://github.com/sharkforge/cutebot-buddies/obstacle-course` |
+
+> 💡 To see the lesson's files inside MakeCode, switch to **JavaScript** and open the **Explorer**
+> under the simulator. You'll find `main.ts` and the lesson's `README.md` there.
 
 ---
 
@@ -62,7 +84,7 @@ The starter program will open, ready to download.
 cutebot-buddies/
 ├── README.md               ← you are here
 ├── LEARNING_PLAN.md        ← the full 12-session course plan (for kids + mentors)
-├── main.ts / pxt.json      ← starter project (import this into MakeCode)
+├── main.ts / pxt.json      ← starter project (a quick robot check)
 ├── lessons/
 │   ├── 01-hello-microbit/      Lights, buttons, and the simulator
 │   ├── 02-first-drive/         Make the Cutebot move!
@@ -74,18 +96,22 @@ cutebot-buddies/
 │   ├── 08-line-follower/       Follow a black line on the floor
 │   ├── 09-smart-robot/         Combine sensors with "modes"
 │   └── 10-radio-remote/        Bonus: drive with a second micro:bit
+│       ├── controller/         (its own project)
+│       └── robot/              (its own project)
 ├── obstacle-course/
 │   ├── README.md           ← how to build and score the final course
-│   └── main.ts             ← demo "course runner" program
+│   ├── main.ts             ← demo "course runner" program
+│   └── pxt.json
 └── docs/
     ├── block-cheatsheet.md ← every Cutebot block and what it does
     └── troubleshooting.md  ← "My robot won't…" fixes
 ```
 
-Each lesson folder has:
-- **`README.md`**: the mission, step-by-step instructions, and challenges
-- **`main.ts`**: working demo code you can paste in to compare with yours
-  (Lesson 10 has two programs instead: `controller.ts` and `robot.ts`)
+Each lesson folder is its own MakeCode project and has:
+- **`README.md`**: the mission, step-by-step instructions, the finished blocks, and challenges
+- **`main.ts`**: working demo code to compare with yours
+- **`pxt.json`**: tells MakeCode which files and extensions the project uses
+  (Lesson 10 has two projects, in `controller/` and `robot/`)
 
 ---
 
