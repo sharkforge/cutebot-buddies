@@ -41,4 +41,65 @@ There are only **4 possibilities**, and the `Tracking state is…` block checks 
 - ⭐⭐⭐ Add a **finish line**: a wide black bar the robot crosses. Can you make it stop there?
   (Hint: you'll need to tell "both on line" at a crossing apart from a normal straight… try using time!)
 
+## 🧩 The finished blocks
+
+This is the same program as the JavaScript in [`main.ts`](main.ts), written out block by block.
+
+> **How to read this:** Each block that sits **un-indented** is its own block on the workspace.
+> Blocks that are **indented** go *inside* the block above them.
+> `[ ]` is a dropdown, number, or text you set. `( )` is a round or pointy block you drop into a slot.
+> For colors, pick the closest swatch in the color picker.
+
+```text
+on start
+    set [running] to [false]
+    set [fast] to [40]
+    set [slow] to [5]
+    set [lastTurn] to [0]
+    show icon [😴 asleep]
+
+on button [A] pressed
+    set [running] to [true]
+    show arrow [North]
+
+on button [B] pressed
+    set [running] to [false]
+    Stop car immediately
+    Turn off all LED headlights
+    show icon [😴 asleep]
+
+forever
+    if ( running ) then
+        if < Tracking state is [● ●] > then
+            Set LED headlights [ALL] color [🟩 green]
+            Set left wheel speed ( fast ) % right wheel speed ( fast ) %
+        else if < Tracking state is [● ◌] > then
+            Turn off all LED headlights
+            Set LED headlights [Left_RGB] color [🟨 yellow]
+            Set left wheel speed ( slow ) % right wheel speed ( fast ) %
+            set [lastTurn] to [0]
+        else if < Tracking state is [◌ ●] > then
+            Turn off all LED headlights
+            Set LED headlights [Right_RGB] color [🟨 yellow]
+            Set left wheel speed ( fast ) % right wheel speed ( slow ) %
+            set [lastTurn] to [1]
+        else
+            Set LED headlights [ALL] color [🟥 red]
+            if < ( lastTurn ) = [0] > then
+                Set left wheel speed [-20] % right wheel speed [30] %
+            else
+                Set left wheel speed [30] % right wheel speed [-20] %
+```
+
+**Where to find these blocks**
+
+| Block | Category |
+|---|---|
+| `Tracking state is` | 🟢 CuteBot. In the dropdown, **●** means *on the line* and **◌** means *off the line* (left sensor first). |
+| Wheel and headlight blocks | 🟢 CuteBot |
+| `if … then … else if … else`, `=` | 🔷 Logic. Click the ➕ on the `if` block to add more branches. |
+| `set … to`, variable bubbles | 🔴 Variables |
+| `forever`, `show arrow`, `show icon` | 🔵 Basic |
+| `on button pressed` | 🟣 Input |
+
 **Compare with:** [`main.ts`](main.ts)

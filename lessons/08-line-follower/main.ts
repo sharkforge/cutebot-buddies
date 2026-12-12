@@ -34,13 +34,13 @@ basic.forever(function () {
         } else if (cuteBot.tracking(cuteBot.TrackingState.L_line_R_unline)) {
             // Only the left sees the line: steer left
             cuteBot.closeheadlights()
-            cuteBot.colorLight(cuteBot.RGBLights.RGB_L, 0xffff00)
+            cuteBot.colorLight(cuteBot.RGBLights.RGB_R, 0xffff00)
             cuteBot.motors(slow, fast)
             lastTurn = 0
         } else if (cuteBot.tracking(cuteBot.TrackingState.L_unline_R_line)) {
             // Only the right sees the line: steer right
             cuteBot.closeheadlights()
-            cuteBot.colorLight(cuteBot.RGBLights.RGB_R, 0xffff00)
+            cuteBot.colorLight(cuteBot.RGBLights.RGB_L, 0xffff00)
             cuteBot.motors(fast, slow)
             lastTurn = 1
         } else {

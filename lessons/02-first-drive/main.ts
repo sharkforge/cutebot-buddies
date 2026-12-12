@@ -12,13 +12,14 @@ input.onButtonPressed(Button.A, function () {
     cuteBot.moveTime(cuteBot.Direction.backward, 50, 1)
 
     // Turn left: only the left light, in yellow
+    // (Heads up: in code RGB_R is the light the dropdown calls "Left_RGB")
     cuteBot.closeheadlights()
-    cuteBot.colorLight(cuteBot.RGBLights.RGB_L, 0xffff00)
+    cuteBot.colorLight(cuteBot.RGBLights.RGB_R, 0xffff00)
     cuteBot.moveTime(cuteBot.Direction.left, 50, 0.5)
 
     // Turn right: only the right light, in yellow
     cuteBot.closeheadlights()
-    cuteBot.colorLight(cuteBot.RGBLights.RGB_R, 0xffff00)
+    cuteBot.colorLight(cuteBot.RGBLights.RGB_L, 0xffff00)
     cuteBot.moveTime(cuteBot.Direction.right, 50, 0.5)
 
     // All done!

@@ -34,4 +34,58 @@ takes, the farther away the object is.
 - ⭐⭐ Parking sensor: beep faster as you get closer.
 - ⭐⭐⭐ "Shy robot": if something comes toward it, it backs away.
 
+## 🧩 The finished blocks
+
+This is the same program as the JavaScript in [`main.ts`](main.ts), written out block by block.
+
+> **How to read this:** Each block that sits **un-indented** is its own block on the workspace.
+> Blocks that are **indented** go *inside* the block above them.
+> `[ ]` is a dropdown, number, or text you set. `( )` is a round or pointy block you drop into a slot.
+> For colors, pick the closest swatch in the color picker.
+
+```text
+on start
+    set [distance] to [0]
+    set [driving] to [false]
+    set [stopDistance] to [15]
+    show icon [😀 happy]
+
+on button [A] pressed
+    set [driving] to [true]
+
+on button [B] pressed
+    set [driving] to [false]
+    Stop car immediately
+
+forever
+    set [distance] to ( HC-SR04 Sonar unit [cm] )
+    if < ( distance ) = [0] > then
+        set [distance] to [999]
+    if < ( distance ) < ( stopDistance ) > then
+        Set LED headlights [ALL] color [🟥 red]
+        Stop car immediately
+        set [driving] to [false]
+        show icon [❌ no]
+    else if < ( distance ) < ( ( stopDistance ) × [2] ) > then
+        Set LED headlights [ALL] color [🟨 yellow]
+        if ( driving ) then
+            Set left wheel speed [20] % right wheel speed [20] %
+    else
+        Set LED headlights [ALL] color [🟩 green]
+        if ( driving ) then
+            Set left wheel speed [40] % right wheel speed [40] %
+    pause (ms) [50]
+```
+
+**Where to find these blocks**
+
+| Block | Category |
+|---|---|
+| `HC-SR04 Sonar unit`, car and headlight blocks | 🟢 CuteBot |
+| `set … to`, variable bubbles | 🔴 Variables |
+| `if … then … else`, `=`, `<`, `true`, `false` | 🔷 Logic. Click the ➕ on an `if` block to add `else if` and `else`. |
+| `( ) × ( )` | 🟪 Math |
+| `forever`, `pause (ms)`, `show icon` | 🔵 Basic |
+| `on button pressed` | 🟣 Input |
+
 **Compare with:** [`main.ts`](main.ts)

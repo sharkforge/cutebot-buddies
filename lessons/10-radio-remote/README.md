@@ -36,4 +36,88 @@ If two teams use the same number, you'll drive each other's robots. 😅
 - ⭐⭐ "Turbo" button (A+B) for full speed.
 - ⭐⭐⭐ Robot sends its distance reading back, and the controller shows it or beeps when close.
 
+## 🧩 The finished blocks
+
+These are the same programs as the JavaScript in [`controller.ts`](controller.ts) and [`robot.ts`](robot.ts), written out block by block. **Build each one in its own project.**
+
+> **How to read this:** Each block that sits **un-indented** is its own block on the workspace.
+> Blocks that are **indented** go *inside* the block above them.
+> `[ ]` is a dropdown, number, or text you set. `( )` is a round or pointy block you drop into a slot.
+> For colors, pick the closest swatch in the color picker.
+
+### 🎮 Controller project (`remote-controller`)
+
+```text
+on start
+    set [throttle] to [0]
+    set [steer] to [0]
+    radio set group [7]
+    show string ["C"]
+
+forever
+    set [steer] to ( map ( acceleration (mg) [x] ) from low [-1023] high [1023] to low [-40] high [40] )
+    if < button [A] is pressed > then
+        set [throttle] to [50]
+    else if < button [B] is pressed > then
+        set [throttle] to [-50]
+    else
+        set [throttle] to [0]
+    radio send value ["t"] = ( throttle )
+    radio send value ["s"] = ( steer )
+    pause (ms) [50]
+
+on [shake]
+    radio send string ["honk"]
+```
+
+### 🚗 Robot project (`remote-robot`, needs the **cutebot** extension)
+
+```text
+on start
+    set [throttle] to [0]
+    set [steer] to [0]
+    set [lastMessage] to [0]
+    radio set group [7]
+    show string ["R"]
+
+on radio received ( name ) ( value )
+    set [lastMessage] to ( running time (ms) )
+    if < ( name ) = ["t"] > then
+        set [throttle] to ( value )
+    else if < ( name ) = ["s"] > then
+        set [steer] to ( value )
+
+on radio received ( receivedString )
+    if < ( receivedString ) = ["honk"] > then
+        play tone [High C] for [1/4 beat]
+
+forever
+    if < ( ( running time (ms) ) − ( lastMessage ) ) > [500] > then
+        Stop car immediately
+        Set LED headlights [ALL] color [🟥 red]
+    else if < ( throttle ) = [0] > then
+        Set left wheel speed ( steer ) % right wheel speed ( [0] − ( steer ) ) %
+        Set LED headlights [ALL] color [🟦 blue]
+    else
+        Set left wheel speed ( ( throttle ) + ( steer ) ) % right wheel speed ( ( throttle ) − ( steer ) ) %
+        Set LED headlights [ALL] color [🟩 green]
+    pause (ms) [20]
+```
+
+> ⚠️ **Two different "on radio received" blocks!** One gives you `name` and `value` (for numbers).
+> The other gives you `receivedString` (for words). You need both.
+
+**Where to find these blocks**
+
+| Block | Category |
+|---|---|
+| `radio set group`, `radio send value`, `radio send string`, `on radio received` | 🩷 Radio |
+| `map`, `+`, `−` | 🟪 Math |
+| `acceleration (mg)`, `button … is pressed`, `running time (ms)`, `on shake` | 🟣 Input (`running time` is under **… more**) |
+| `if … else if … else`, `=`, `>` | 🔷 Logic |
+| `set … to`, variable bubbles | 🔴 Variables |
+| `play tone` | 🟠 Music |
+| Car and headlight blocks | 🟢 CuteBot |
+| `forever`, `pause (ms)`, `show string` | 🔵 Basic |
+
 **Compare with:** [`controller.ts`](controller.ts) and [`robot.ts`](robot.ts)

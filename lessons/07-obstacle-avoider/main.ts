@@ -9,7 +9,7 @@ let dodges = 0
 let tooClose = 15 // cm. 🔧 Tune this!
 
 function dodge () {
-    dodges = dodges + 1
+    dodges += 1
     cuteBot.stopcar()
     cuteBot.colorLight(cuteBot.RGBLights.ALL, 0xff0000)
     music.playTone(220, music.beat(BeatFraction.Eighth))

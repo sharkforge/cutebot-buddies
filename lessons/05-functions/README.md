@@ -24,4 +24,66 @@
 - ⭐⭐ `driveSquare(size)` that uses your other functions.
 - ⭐⭐⭐ `turnDegrees(angle)`: figure out the math to turn any angle using your 90° time.
 
+## 🧩 The finished blocks
+
+This is the same program as the JavaScript in [`main.ts`](main.ts), written out block by block.
+
+> **How to read this:** Each block that sits **un-indented** is its own block on the workspace.
+> Blocks that are **indented** go *inside* the block above them.
+> `[ ]` is a dropdown, number, or text you set. `( )` is a round or pointy block you drop into a slot.
+> For colors, pick the closest swatch in the color picker.
+
+```text
+on start
+    set [turnTime] to [0.45]
+    show icon [😀 happy]
+
+function turnLeft90
+    Go [Left] at speed [50] % for ( turnTime ) seconds
+
+function turnRight90
+    Go [Right] at speed [50] % for ( turnTime ) seconds
+
+function driveForward ( seconds )
+    Set LED headlights [ALL] color [🟩 green]
+    Go [Forward] at speed [50] % for ( seconds ) seconds
+    Turn off all LED headlights
+
+function victoryDance
+    repeat [2] times
+        Set LED headlights [Right_RGB] color [🟪 magenta]
+        Set LED headlights [Left_RGB] color [🩵 cyan]
+        Set left wheel speed [60] % right wheel speed [-60] %
+        pause (ms) [400]
+        Set LED headlights [Right_RGB] color [🩵 cyan]
+        Set LED headlights [Left_RGB] color [🟪 magenta]
+        Set left wheel speed [-60] % right wheel speed [60] %
+        pause (ms) [400]
+    Stop car immediately
+    Turn off all LED headlights
+    show icon [😀 happy]
+
+on button [A] pressed
+    call driveForward [1.5]
+    call turnLeft90
+    call driveForward [1]
+    call turnRight90
+    call driveForward [0.5]
+
+on button [B] pressed
+    call victoryDance
+```
+
+**Where to find these blocks**
+
+| Block | Category |
+|---|---|
+| `function`, `call` | 🔵 Advanced → Functions (click **Make a Function…**) |
+| The `seconds` bubble | Drag it off the top of the `driveForward` function block |
+| `set … to`, the `turnTime` bubble | 🔴 Variables |
+| `repeat … times` | 🟢 Loops |
+| All the green car and headlight blocks | 🟢 CuteBot |
+| `on button pressed` | 🟣 Input |
+| `pause (ms)`, `show icon` | 🔵 Basic |
+
 **Compare with:** [`main.ts`](main.ts)

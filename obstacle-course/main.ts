@@ -103,7 +103,7 @@ function dodgeObstacle () {
     cuteBot.moveTime(cuteBot.Direction.left, 50, turnTime)
     cuteBot.moveTime(cuteBot.Direction.forward, 40, dodgePast)
     cuteBot.moveTime(cuteBot.Direction.left, 50, turnTime)
-    dodged = dodged + 1
+    dodged += 1
     setMode(SEARCH)
 }
 

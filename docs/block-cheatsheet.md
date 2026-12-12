@@ -7,7 +7,7 @@ Every block in the green **CuteBot** category, plus the JavaScript that matches 
 
 | Block | JavaScript | Notes |
 |---|---|---|
-| Go `forward` at speed `50`% for `1` seconds | `cuteBot.moveTime(cuteBot.Direction.forward, 50, 1)` | Directions: `forward`, `backward`, `left`, `right`. Waits until done. |
+| Go `Forward` at speed `50`% for `1` seconds | `cuteBot.moveTime(cuteBot.Direction.forward, 50, 1)` | Dropdown: `Forward`, `Backward`, `Left`, `Right`. Waits until done. |
 | Set left wheel speed `50`% right wheel speed `50`% | `cuteBot.motors(50, 50)` | -100 to 100. Keeps going until you change it or stop. |
 | Go straight at full speed | `cuteBot.forward()` | Keeps going until stopped |
 | Reverse at full speed | `cuteBot.backforward()` | (Yes, it's spelled "backforward" in code!) |
@@ -33,7 +33,8 @@ Every block in the green **CuteBot** category, plus the JavaScript that matches 
 | Set LED headlights `ALL` color R:`255` G:`0` B:`0` | `cuteBot.singleheadlights(cuteBot.RGBLights.ALL, 255, 0, 0)` |
 | Turn off all LED headlights | `cuteBot.closeheadlights()` |
 
-Lights: `RGB_L` (left), `RGB_R` (right), `ALL` (both).
+Dropdown choices: `Left_RGB`, `Right_RGB`, `ALL`.
+⚠️ **The names are swapped in code:** the `Left_RGB` dropdown is `cuteBot.RGBLights.RGB_R`, and `Right_RGB` is `cuteBot.RGBLights.RGB_L`.
 Colors in code: `0xff0000` red · `0x00ff00` green · `0x0000ff` blue · `0xffff00` yellow · `0xff00ff` purple · `0x00ffff` cyan · `0xffffff` white
 
 ## 👀 Distance sensor (ultrasonic)
@@ -49,12 +50,12 @@ Colors in code: `0xff0000` red · `0x00ff00` green · `0x0000ff` blue · `0xffff
 
 | Block | JavaScript | Means |
 |---|---|---|
-| Tracking state is `●● both on line` | `cuteBot.tracking(cuteBot.TrackingState.L_R_line)` | Both sensors see black |
-| Tracking state is `●◌ left on line` | `cuteBot.tracking(cuteBot.TrackingState.L_line_R_unline)` | Only left sees black |
-| Tracking state is `◌● right on line` | `cuteBot.tracking(cuteBot.TrackingState.L_unline_R_line)` | Only right sees black |
-| Tracking state is `◌◌ both off line` | `cuteBot.tracking(cuteBot.TrackingState.L_R_unline)` | Neither sees black |
-| `Left` line sensor `FindLine` | `cuteBot.trackSide(cuteBot.MbPins.Left, cuteBot.MbEvents.FindLine)` | Check one sensor |
-| On `Left` line `FindLine` | `cuteBot.trackEvent(cuteBot.MbPins.Left, cuteBot.MbEvents.FindLine, function () {})` | Event when a sensor finds or loses the line |
+| Tracking state is `● ●` (both on line) | `cuteBot.tracking(cuteBot.TrackingState.L_R_line)` | Both sensors see black |
+| Tracking state is `● ◌` (only left on line) | `cuteBot.tracking(cuteBot.TrackingState.L_line_R_unline)` | Only left sees black |
+| Tracking state is `◌ ●` (only right on line) | `cuteBot.tracking(cuteBot.TrackingState.L_unline_R_line)` | Only right sees black |
+| Tracking state is `◌ ◌` (both off line) | `cuteBot.tracking(cuteBot.TrackingState.L_R_unline)` | Neither sees black |
+| `Left` line sensor `Found` | `cuteBot.trackSide(cuteBot.MbPins.Left, cuteBot.MbEvents.FindLine)` | Check one sensor |
+| On `Left` line `Found` | `cuteBot.trackEvent(cuteBot.MbPins.Left, cuteBot.MbEvents.FindLine, function () {})` | Event when a sensor finds (`Found`) or loses (`Lost`) the line |
 
 ## 🦾 Extras
 
