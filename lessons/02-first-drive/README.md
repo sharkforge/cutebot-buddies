@@ -2,6 +2,14 @@
 
 **Mission:** Make your Cutebot move for the very first time!
 
+> 📥 **Open this lesson in MakeCode:** on the [MakeCode home screen](https://makecode.microbit.org/), click **Import → Import URL** and paste:
+>
+> ```
+> https://github.com/sharkforge/cutebot-buddies/lessons/02-first-drive
+> ```
+>
+> It opens in **JavaScript** view. Click **Blocks** at the top to see the blocks. Try building it yourself first, and open the demo to compare or get unstuck!
+
 ## You'll learn
 - How to add the **Cutebot extension**
 - **Sequence**: the robot does blocks in order, top to bottom

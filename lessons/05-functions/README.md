@@ -2,6 +2,14 @@
 
 **Mission:** Teach your robot new moves it can use again and again, like on course day!
 
+> 📥 **Open this lesson in MakeCode:** on the [MakeCode home screen](https://makecode.microbit.org/), click **Import → Import URL** and paste:
+>
+> ```
+> https://github.com/sharkforge/cutebot-buddies/lessons/05-functions
+> ```
+>
+> It opens in **JavaScript** view. Click **Blocks** at the top to see the blocks. Try building it yourself first, and open the demo to compare or get unstuck!
+
 ## You'll learn
 - **Functions**: give a group of blocks a name, then use ("call") that name anywhere
 - **Parameters**: a function can take an input, like *how many seconds* to drive

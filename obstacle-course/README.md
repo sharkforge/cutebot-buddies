@@ -77,6 +77,14 @@ Each team gets **3 runs**. **The best run counts.**
 
 ## 💻 The demo course runner: [`main.ts`](main.ts)
 
+> 📥 **Open this lesson in MakeCode:** on the [MakeCode home screen](https://makecode.microbit.org/), click **Import → Import URL** and paste:
+>
+> ```
+> https://github.com/sharkforge/cutebot-buddies/obstacle-course
+> ```
+>
+> It opens in **JavaScript** view. Click **Blocks** at the top to see the blocks.
+
 This program combines every lesson. It's a **reference**: teams should build their own
 from their Lesson 9 code, then compare with this one or borrow ideas.
 

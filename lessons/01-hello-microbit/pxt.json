@@ -1,0 +1,17 @@
+{
+    "name": "cutebot-01-hello-microbit",
+    "version": "1.0.0",
+    "description": "Lesson 1: Hello, micro:bit! Lights, buttons, and the simulator",
+    "dependencies": {
+        "core": "*",
+        "radio": "*"
+    },
+    "files": [
+        "main.ts",
+        "README.md"
+    ],
+    "preferredEditor": "tsprj",
+    "supportedTargets": [
+        "microbit"
+    ]
+}

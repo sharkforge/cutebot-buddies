@@ -1,0 +1,17 @@
+{
+    "name": "cutebot-10-remote-controller",
+    "version": "1.0.0",
+    "description": "Lesson 10 (bonus): Radio remote, the CONTROLLER micro:bit",
+    "dependencies": {
+        "core": "*",
+        "radio": "*"
+    },
+    "files": [
+        "main.ts",
+        "README.md"
+    ],
+    "preferredEditor": "tsprj",
+    "supportedTargets": [
+        "microbit"
+    ]
+}

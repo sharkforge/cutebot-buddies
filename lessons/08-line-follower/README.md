@@ -2,6 +2,14 @@
 
 **Mission:** Make your robot follow a black line on the floor. This is the #1 skill for the obstacle course!
 
+> 📥 **Open this lesson in MakeCode:** on the [MakeCode home screen](https://makecode.microbit.org/), click **Import → Import URL** and paste:
+>
+> ```
+> https://github.com/sharkforge/cutebot-buddies/lessons/08-line-follower
+> ```
+>
+> It opens in **JavaScript** view. Click **Blocks** at the top to see the blocks. Try building it yourself first, and open the demo to compare or get unstuck!
+
 ## How the line sensors work
 Under the Cutebot are **two infrared sensors** (left and right). They shine invisible light at the floor.
 **White** reflects lots of light back, and **black** soaks it up. So the robot can tell when a sensor is over the line.

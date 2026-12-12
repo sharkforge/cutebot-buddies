@@ -2,6 +2,14 @@
 
 **Mission:** Control each wheel on its own, and use a **variable** to remember the speed.
 
+> 📥 **Open this lesson in MakeCode:** on the [MakeCode home screen](https://makecode.microbit.org/), click **Import → Import URL** and paste:
+>
+> ```
+> https://github.com/sharkforge/cutebot-buddies/lessons/04-speed-and-variables
+> ```
+>
+> It opens in **JavaScript** view. Click **Blocks** at the top to see the blocks. Try building it yourself first, and open the demo to compare or get unstuck!
+
 ## You'll learn
 - **`Set left wheel speed __% right wheel speed __%`**: each wheel goes from **-100** (full backward) to **100** (full forward)
 - How different wheel speeds make **curves** and **spins** (this is called *differential drive*)

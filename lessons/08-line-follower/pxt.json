@@ -1,0 +1,18 @@
+{
+    "name": "cutebot-08-line-follower",
+    "version": "1.0.0",
+    "description": "Lesson 8: Follow a black line on the floor",
+    "dependencies": {
+        "core": "*",
+        "radio": "*",
+        "cutebot": "github:elecfreaks/pxt-cutebot#v6.2.6"
+    },
+    "files": [
+        "main.ts",
+        "README.md"
+    ],
+    "preferredEditor": "tsprj",
+    "supportedTargets": [
+        "microbit"
+    ]
+}

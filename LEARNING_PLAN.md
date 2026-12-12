@@ -172,7 +172,7 @@ What did you *want* it to do? Which block is responsible?"
   sounds to show what the robot is "thinking." Fresh batteries change speeds!
 - **Activities:**
   1. Walk the course and draw it as a map. Label which skill each section needs.
-  2. Load `obstacle-course/main.ts` *or* build up your Session 9 code.
+  2. Import the course runner (`.../cutebot-buddies/obstacle-course`) *or* build up your Session 9 code.
   3. Test each station 3 times and log the result: ✅ / ❌ / what went wrong.
   4. Tune: speeds, the obstacle distance, the dodge turn time, and the search behavior.
 - **Check:** Every team can explain one bug they found and how they fixed it.
@@ -191,7 +191,7 @@ What did you *want* it to do? Which block is responsible?"
 
 | If a team is… | Try… |
 |---|---|
-| Stuck or frustrated | Paste the lesson `main.ts`, run it, then change *one* thing. Pair with a buddy team. |
+| Stuck or frustrated | Import the lesson demo (Import → Import URL, see the main README), run it, then change *one* thing. Pair with a buddy team. |
 | On track | The ⭐ challenges in the lesson README |
 | Flying ahead | Switch to **JavaScript** view and write a feature in text. Add a servo gripper (`Set servo S1 angle`). Make line following smoother with more speed levels. Write their own course station. |
 
